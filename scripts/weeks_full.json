@@ -4013,9 +4013,9 @@
   "block": 2,
   "phase": 1,
   "phase_name": "Transición · Reconstrucción base",
-  "weekly_km": 40,
-  "long_run": 16,
-  "focus": "Reconstruir la base aeróbica tras Behobia con incrementos suaves (~10-15% desde el recovery), preparando el terreno para el bloque de maratón.",
+  "weekly_km": 33,
+  "long_run": 12,
+  "focus": "Semana con carrera: Carrera de las Empresas el domingo 13 (10K, a ritmo controlado como sesión de calidad). Sin long run esta semana: el volumen del finde lo pone la carrera. Sirve de test de forma camino a Getafe (31 ene).",
   "deload": false,
   "days": [
    {
@@ -4066,36 +4066,36 @@
    },
    {
     "d": "MIÉ",
-    "title": "6×400m",
-    "type": "interval",
-    "pace": "5:05-5:30",
-    "dist": "7 km",
+    "title": "Z2 + 4 strides",
+    "type": "ez",
+    "pace": "6:00-6:50",
+    "dist": "6 km",
     "steps": [
      {
-      "label": "Calentamiento",
-      "detail": "2 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
+      "label": "Inicio",
+      "detail": "1.5 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
      },
      {
-      "label": "Serie: 6 × 400m",
-      "detail": "6 × 400m a 5:05-5:30/km · recuperación: 400m trote suave (~2')"
+      "label": "Cuerpo",
+      "detail": "3.5 km a 6:00-6:50/km · FC 124-143"
      },
      {
-      "label": "Enfriamiento",
-      "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
+      "label": "Strides finales",
+      "detail": "4 × 20\" a <5:15/km · recuperación: 40\" trote suave"
      }
     ],
-    "detail": "400m a 5:05-5:30/km. Total: ~7 km"
+    "detail": "Semana de carrera: sin intervalos, solo activación. Total: ~6 km"
    },
    {
     "d": "JUE",
-    "title": "3km activación + Fuerza B",
+    "title": "3km activación + Fuerza ligera (sin piernas)",
     "type": "strength",
-    "pace": "Sesión B",
-    "dist": "3km + 35-40min",
+    "pace": "Fuerza ligera",
+    "dist": "3km + 20min",
     "steps": [
      {
       "label": "1. Trote de activación",
-      "detail": "3km a 6:00-6:50/km · FC<140 · activación antes de la fuerza, no fatiga"
+      "detail": "3km a 6:00-6:50/km · FC<140 · solo activar"
      },
      {
       "label": "2. Press banca/flexiones",
@@ -4106,78 +4106,70 @@
       "detail": "3×12 c/lado · 20-22kg · descanso 60\""
      },
      {
-      "label": "4. Hurdle hops",
-      "detail": "4×8 · peso corporal · descanso 90\""
-     },
-     {
-      "label": "5. Hip thrust",
-      "detail": "4×10 · 30-40kg · descanso 75\""
-     },
-     {
-      "label": "6. Elevación piernas rectas",
-      "detail": "3×12 · peso corporal"
-     },
-     {
-      "label": "7. Zancada caminada",
-      "detail": "3×10 c/lado · 10kg/mano"
+      "label": "4. Plancha + Pallof",
+      "detail": "3×40\" plancha + 3×10 Pallof c/lado"
      }
     ],
-    "detail": "Ver tabla completa de 'Sesión B' (Cuerpo completo) en la pestaña Fuerza. Trote corto antes de la fuerza como activación (no como entrenamiento aeróbico) — llega fresco a la fuerza. Total: ~3 km"
+    "detail": "Sin tren inferior: carrera el domingo 13. Total: ~3 km"
    },
    {
     "d": "VIE",
-    "title": "Z2 suave",
-    "type": "ez",
-    "pace": "6:00-6:50",
-    "dist": "35-40 min",
-    "steps": [
-     {
-      "label": "Rodaje Z2",
-      "detail": "35 min a FC 124-143 · ritmo orientativo 6:00-6:50/km · conversacional, frases completas · manda la FC (≤143): si el ritmo sale más lento, perfecto"
-     },
-     {
-      "label": "Enfriamiento",
-      "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
-     }
-    ],
-    "detail": "FC 124-143. Transición suave hacia el long run del sábado. Rige la FC, no el ritmo."
-   },
-   {
-    "d": "SÁB",
-    "title": "Long Run progresivo",
-    "type": "long",
-    "pace": "6:10-6:50",
-    "dist": "16 km",
-    "steps": [
-     {
-      "label": "Inicio",
-      "detail": "2 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
-     },
-     {
-      "label": "Cuerpo",
-      "detail": "12 km a 6:10-6:50/km · FC 124-143"
-     },
-     {
-      "label": "Final",
-      "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
-     },
-     {
-      "label": "Nutrición e hidratación",
-      "detail": "Practica desde el principio: 40-50 g de carbohidrato/h (gel con glucosa+fructosa, no solo fructosa) y 150-200 ml de agua cada 15-20' a sorbos, sin esperar a la sed. Desayuno rico en carbohidrato 2,5-3 h antes."
-     }
-    ],
-    "detail": "Ritmo cómodo, FC ≤143 (si el ritmo sale a 6:15-6:30/km, perfecto). Reconstruyendo la resistencia de base. Total: ~16 km"
-   },
-   {
-    "d": "DOM",
     "title": "Descanso total",
     "type": "rest",
     "steps": [],
     "total": "0 km",
-    "detail": "Descanso total. Recuperación tras el long run del sábado."
+    "detail": "Descanso pre-carrera. Prepara dorsal, ropa por capas y cómo llegas."
+   },
+   {
+    "d": "SÁB",
+    "title": "Activación suave pre-carrera",
+    "type": "ez",
+    "pace": "6:00-6:50",
+    "dist": "4 km",
+    "steps": [
+     {
+      "label": "Inicio",
+      "detail": "1 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
+     },
+     {
+      "label": "Cuerpo",
+      "detail": "2.5 km a 6:00-6:50/km · FC 124-143"
+     }
+    ],
+    "detail": "Solo piernas activas. Cena de carbohidrato y a dormir. Total: ~4 km"
+   },
+   {
+    "d": "DOM",
+    "title": "🏁 CARRERA DE LAS EMPRESAS (Madrid)",
+    "type": "race",
+    "pace": "5:30-5:50",
+    "dist": "10 km",
+    "steps": [
+     {
+      "label": "Calentamiento",
+      "detail": "2 km a 6:50-7:45/km + 3-4 strides de 20\" antes de la salida"
+     },
+     {
+      "label": "Km 0-3",
+      "detail": "Controlado: 5:30-5:50 alto o 2-3\"/km más lento. No te lleve la salida."
+     },
+     {
+      "label": "Km 3-8",
+      "detail": "Ritmo estable a 5:30-5:50/km · FC 156-166 · aire para hablar frases cortas."
+     },
+     {
+      "label": "Km 8-10",
+      "detail": "Solo si te sientes bien: exprime. Si no, mantén y fin."
+     },
+     {
+      "label": "Logística",
+      "detail": "Salida domingo 13 por la mañana; llega 40' antes."
+     }
+    ],
+    "detail": "10K a ritmo controlado (Z4). Entrenamiento de calidad, no objetivo: test de forma camino a Getafe. Total: ~12 km"
    }
   ],
-  "milestone": null
+  "milestone": "🏁 EMPRESAS · 13 DIC"
  },
  {
   "num": 27,
@@ -4522,9 +4514,9 @@
   "block": 2,
   "phase": 2,
   "phase_name": "Transición · Construcción específica",
-  "weekly_km": 39,
-  "long_run": 16,
-  "focus": "Construir resistencia específica para el maratón con incrementos suaves, usando Getafe como punto de control.",
+  "weekly_km": 32,
+  "long_run": 15,
+  "focus": "Semana de San Silvestre Vallecana (jueves 31 por la noche, 10K): la carrera es la sesión de calidad de la semana. Long run el sábado 2 suave. Nochevieja: cena temprana y ligera antes de la carrera, y Año Nuevo a recuperar.",
   "deload": false,
   "days": [
    {
@@ -4533,145 +4525,101 @@
     "type": "rest",
     "steps": [],
     "total": "0 km",
-    "detail": "Estiramientos suaves opcionales 10 min. Foam roller si tienes."
+    "detail": "Descanso post-Navidad."
    },
    {
     "d": "MAR",
-    "title": "3km activación + Fuerza A",
-    "type": "strength",
-    "pace": "Sesión A",
-    "dist": "3km + 35-40min",
+    "title": "Z1-Z2 muy suave",
+    "type": "ez",
+    "pace": "6:50-7:45",
+    "dist": "5 km",
     "steps": [
      {
-      "label": "1. Trote de activación",
-      "detail": "3km a 6:00-6:50/km · FC<140 · activación antes de la fuerza, no fatiga"
+      "label": "Inicio",
+      "detail": "1 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
      },
      {
-      "label": "2. Goblet Squat",
-      "detail": "3×15 · 10kg · descanso 60\""
+      "label": "Cuerpo",
+      "detail": "3 km a 6:50-7:45/km · FC <124"
      },
      {
-      "label": "3. Staggered RDL",
-      "detail": "3×12 c/lado · 17.5kg · descanso 75\""
-     },
-     {
-      "label": "4. Búlgara",
-      "detail": "3×10 c/lado · peso corporal · descanso 90\""
-     },
-     {
-      "label": "5. Puente glúteo c/pausa",
-      "detail": "3×12 · +10kg · descanso 60\""
-     },
-     {
-      "label": "6. Gemelo excéntrico",
-      "detail": "3×15 · bilateral · descanso 60\""
-     },
-     {
-      "label": "7. Plancha + Pallof",
-      "detail": "3×40\" plancha + 3×10 Pallof c/lado"
-     }
-    ],
-    "detail": "Ver tabla completa de 'Sesión A' (Piernas+Core) en la pestaña Fuerza. Trote corto antes de la fuerza como activación (no como entrenamiento aeróbico) — llega fresco a la fuerza. Total: ~3 km"
-   },
-   {
-    "d": "MIÉ",
-    "title": "Fartlek 6×(3'/2')",
-    "type": "interval",
-    "pace": "5:30-5:50",
-    "dist": "11 km",
-    "steps": [
-     {
-      "label": "Calentamiento",
-      "detail": "2.5 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
-     },
-     {
-      "label": "Fartlek: 6 × (3'/2')",
-      "detail": "6 × 3' fuerte a 5:30-5:50/km · recuperación: 2' trote suave"
-     },
-     {
-      "label": "Enfriamiento",
+      "label": "Final",
       "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
      }
     ],
-    "detail": "3' a 5:30-5:50/km seguido de 2' recuperación. Total: ~11 km"
+    "detail": "Solo mover las piernas. Total: ~5 km"
+   },
+   {
+    "d": "MIÉ",
+    "title": "Descanso total",
+    "type": "rest",
+    "steps": [],
+    "total": "0 km",
+    "detail": "Descanso: carrera mañana por la noche. Cena ligera y temprana (carbohidrato)."
    },
    {
     "d": "JUE",
-    "title": "3km activación + Fuerza B",
-    "type": "strength",
-    "pace": "Sesión B",
-    "dist": "3km + 35-40min",
+    "title": "🏁 SAN SILVESTRE VALLECANA (noche)",
+    "type": "race",
+    "pace": "5:30-5:50",
+    "dist": "10 km",
     "steps": [
      {
-      "label": "1. Trote de activación",
-      "detail": "3km a 6:00-6:50/km · FC<140 · activación antes de la fuerza, no fatiga"
+      "label": "Calentamiento",
+      "detail": "2 km a 6:50-7:45/km + 3-4 strides de 20\" antes de la salida"
      },
      {
-      "label": "2. Press banca/flexiones",
-      "detail": "3×12 · 50% RM · descanso 75\""
+      "label": "Km 0-3",
+      "detail": "Controlado: 5:30-5:50 alto o 2-3\"/km más lento. No te lleve la salida."
      },
      {
-      "label": "3. Remo mancuerna",
-      "detail": "3×12 c/lado · 20-22kg · descanso 60\""
+      "label": "Km 3-8",
+      "detail": "Ritmo estable a 5:30-5:50/km · FC 156-166 · aire para hablar frases cortas."
      },
      {
-      "label": "4. Hurdle hops",
-      "detail": "4×8 · peso corporal · descanso 90\""
+      "label": "Km 8-10",
+      "detail": "Solo si te sientes bien: exprime. Si no, mantén y fin."
      },
      {
-      "label": "5. Hip thrust",
-      "detail": "4×10 · 30-40kg · descanso 75\""
-     },
-     {
-      "label": "6. Elevación piernas rectas",
-      "detail": "3×12 · peso corporal"
-     },
-     {
-      "label": "7. Zancada caminada",
-      "detail": "3×10 c/lado · 10kg/mano"
+      "label": "Logística",
+      "detail": "Carrera por la noche del 31: abrígate al terminar, cambia de ropa en la meta."
      }
     ],
-    "detail": "Ver tabla completa de 'Sesión B' (Cuerpo completo) en la pestaña Fuerza. Trote corto antes de la fuerza como activación (no como entrenamiento aeróbico) — llega fresco a la fuerza. Total: ~3 km"
+    "detail": "10K nocturna. Última calidad del año: ritmo controlado, a disfrutar del ambiente. Total: ~12 km"
    },
    {
     "d": "VIE",
-    "title": "Recovery Z1",
-    "type": "ez",
-    "pace": "6:50-7:45",
-    "dist": "25-30 min",
-    "steps": [
-     {
-      "label": "Trote de recuperación",
-      "detail": "25-30 min a FC <124 · ritmo orientativo 6:50-7:45/km · sin objetivo de distancia"
-     }
-    ],
-    "detail": "Regeneración activa. FC por debajo de 124 toda la sesión. Deja las piernas listas para el long run del sábado."
+    "title": "Descanso total",
+    "type": "rest",
+    "steps": [],
+    "total": "0 km",
+    "detail": "Año Nuevo: caminar suave si apetece. Nada más."
    },
    {
     "d": "SÁB",
-    "title": "Long Run + ritmo final",
+    "title": "Long Run suave",
     "type": "long",
-    "pace": "6:10-6:50 → 3km a 5:45-6:05",
-    "dist": "16 km",
+    "pace": "6:10-6:50",
+    "dist": "15 km",
     "steps": [
      {
       "label": "Inicio",
       "detail": "2 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
      },
      {
-      "label": "Cuerpo suave",
+      "label": "Cuerpo",
       "detail": "11 km a 6:10-6:50/km · FC 124-143"
      },
      {
-      "label": "Últimos 3km a ritmo tempo",
-      "detail": "3km a 5:45-6:05/km · FC 150-163"
+      "label": "Final",
+      "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
      },
      {
       "label": "Nutrición e hidratación",
       "detail": "Practica desde el principio: 40-50 g de carbohidrato/h (gel con glucosa+fructosa, no solo fructosa) y 150-200 ml de agua cada 15-20' a sorbos, sin esperar a la sed. Desayuno rico en carbohidrato 2,5-3 h antes."
      }
     ],
-    "detail": "Introduciendo progresivamente trabajo a ritmo más exigente en el long run, preparando el cuerpo para el ritmo de maratón (se calibrará tras Getafe). Total: ~16 km"
+    "detail": "Suave, FC ≤143. Sin ritmo: solo distancia. Total: ~15 km"
    },
    {
     "d": "DOM",
@@ -4679,10 +4627,10 @@
     "type": "rest",
     "steps": [],
     "total": "0 km",
-    "detail": "Descanso total. Recuperación tras el long run del sábado."
+    "detail": "Descanso. Recuperar del fin de año."
    }
   ],
-  "milestone": null
+  "milestone": "🏁 SAN SILVESTRE · 31 DIC"
  },
  {
   "num": 30,
