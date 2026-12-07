@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01",
-  "source": "Repaso mensual de entrenador (dic): 20 runs/158 km en 30 días, +17-26% sobre plan con 5/5 sesiones y calidad cumplida (6x400, cuestas, progresivos). Z2 mediana 6:00 estable tres semanas a FC 141-146: bandas correctas, sin cambios.",
-  "notes": "Lectura del mes (dic): asimilas un 20% más de volumen del previsto sin señales de fatiga — ritmo Z2 estable a la misma FC. Mantenlo. Único matiz: el long run te queda corto (13,7 km frente a los 15 de la semana): el domingo tómate los 15-16 completos. MP sin cambios hasta Getafe (31 ene): la consistencia de diciembre es lo que decide el sub-4h. Volumen por encima del plan: si se mantiene 3 semanas más, valorar subir el long run objetivo.",
+  "updated": "2026-12-07",
+  "source": "Recalibración determinista desde Strava (sem 26, 3 runs, 19 km). sin cambios de banda",
+  "notes": "Semana 26: 19.4 km reales de 33 previstos (59%), 3 de 5 sesiones con carrera. Sin cambios de ritmo: datos estables.",
   "zones": {
     "Z1": "6:50-7:45",
     "Z2": "6:00-6:50",

@@ -22,5 +22,13 @@
     "km_plan": 36,
     "z2_median": 360,
     "shift": 0
+  },
+  {
+    "date": "2026-12-07",
+    "week": 26,
+    "km": 19.4,
+    "km_plan": 33,
+    "z2_median": null,
+    "shift": 0
   }
 ]
