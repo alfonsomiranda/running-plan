@@ -39,7 +39,9 @@ def http(method, url, key, payload=None):
     data = json.dumps(payload).encode() if payload is not None else None
     req = urllib.request.Request(url, data=data, method=method, headers={
         "Authorization": "Basic " + base64.b64encode((key + ":").encode()).decode(),
-        "Content-Type": "application/json"})
+        "Content-Type": "application/json",
+        "Accept": "application/json",
+        "User-Agent": "running-plan-sync/1.0 (github.com/alfonsomiranda/running-plan)"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read())
