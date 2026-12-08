@@ -4013,78 +4013,46 @@
   "block": 2,
   "phase": 1,
   "phase_name": "Transición · Reconstrucción base",
-  "weekly_km": 33,
-  "long_run": 12,
-  "focus": "Semana con carrera: Carrera de las Empresas el domingo 13 (10K, a ritmo controlado como sesión de calidad). Sin long run esta semana: el volumen del finde lo pone la carrera. Sirve de test de forma camino a Getafe (31 ene).",
+  "weekly_km": 27,
+  "long_run": 9,
+  "focus": "Semana de regreso tras el proceso vírico (fiebre hasta el ~6 dic). Regla de oro: solo trote Z1/Z2 corto, sin fuerza ni calidad, y se para TODO si reaparecen malestar, tos con esfuerzo o dolor de cabeza al trotar. La Carrera de las Empresas se salta: no es un objetivo y forzarla aquí costaría semanas de base antes de Getafe (31 ene).",
   "deload": false,
   "days": [
    {
     "d": "LUN",
-    "title": "Descanso total",
-    "type": "rest",
-    "steps": [],
-    "total": "0 km",
-    "detail": "Estiramientos suaves opcionales 10 min. Foam roller si tienes."
+    "title": "30' Z1 muy suave (hecho)",
+    "type": "ez",
+    "pace": "6:50-7:45",
+    "dist": "4,6 km",
+    "steps": [
+     {
+      "label": "Trote",
+      "detail": "30' a 6:50-7:45/km · FC <124 · hecho el 7 dic con el virus recién ido"
+     }
+    ],
+    "detail": "Trote de control: el cuerpo responde flojo, normal a los 2 días sin fiebre."
    },
    {
     "d": "MAR",
-    "title": "3km activación + Fuerza A",
-    "type": "strength",
-    "pace": "Sesión A",
-    "dist": "3km + 35-40min",
-    "steps": [
-     {
-      "label": "1. Trote de activación",
-      "detail": "3km a 6:00-6:50/km · FC<140 · activación antes de la fuerza, no fatiga"
-     },
-     {
-      "label": "2. Goblet Squat",
-      "detail": "3×15 · 10kg · descanso 60\""
-     },
-     {
-      "label": "3. Staggered RDL",
-      "detail": "3×12 c/lado · 17.5kg · descanso 75\""
-     },
-     {
-      "label": "4. Búlgara",
-      "detail": "3×10 c/lado · peso corporal · descanso 90\""
-     },
-     {
-      "label": "5. Puente glúteo c/pausa",
-      "detail": "3×12 · +10kg · descanso 60\""
-     },
-     {
-      "label": "6. Gemelo excéntrico",
-      "detail": "3×15 · bilateral · descanso 60\""
-     },
-     {
-      "label": "7. Plancha + Pallof",
-      "detail": "3×40\" plancha + 3×10 Pallof c/lado"
-     }
-    ],
-    "detail": "Ver tabla completa de 'Sesión A' (Piernas+Core) en la pestaña Fuerza. Trote corto antes de la fuerza como activación (no como entrenamiento aeróbico) — llega fresco a la fuerza. Total: ~3 km"
+    "title": "Descanso · paseo suave (hecho)",
+    "type": "rest",
+    "steps": [],
+    "total": "0 km",
+    "detail": "Madrugón cansado: paseo en vez de trote. El regreso no tiene días fijos, tiene reglas."
    },
    {
     "d": "MIÉ",
-    "title": "Z2 + 4 strides",
+    "title": "30' Z1 suave (pasado de martes)",
     "type": "ez",
-    "pace": "6:00-6:50",
-    "dist": "6 km",
+    "pace": "6:50-7:45",
+    "dist": "4 km",
     "steps": [
      {
-      "label": "Inicio",
-      "detail": "1.5 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
-     },
-     {
-      "label": "Cuerpo",
-      "detail": "3.5 km a 6:00-6:50/km · FC 124-143"
-     },
-     {
-      "label": "Strides finales",
-      "detail": "4 × 20\" a <5:15/km · recuperación: 40\" trote suave"
+      "label": "Trote",
+      "detail": "30' a 6:50-7:45/km · FC <124 · si la cabeza va bien, alarga a 35'"
      }
     ],
-    "detail": "Semana de carrera: sin intervalos, solo activación. Total: ~6 km"
+    "detail": "Solo si despiertas sin dolor de cabeza. Si hay malestar: caminar 30' y mañana otra vez."
    },
    {
     "d": "JUE",
@@ -4110,7 +4078,7 @@
       "detail": "3×40\" plancha + 3×10 Pallof c/lado"
      }
     ],
-    "detail": "Sin tren inferior: carrera el domingo 13. Total: ~3 km"
+    "detail": "Primera fuerza del regreso, solo si te encuentras bien: tren superior y core, sin cargar piernas. Total: ~3 km"
    },
    {
     "d": "VIE",
@@ -4118,58 +4086,54 @@
     "type": "rest",
     "steps": [],
     "total": "0 km",
-    "detail": "Descanso pre-carrera. Prepara dorsal, ropa por capas y cómo llegas."
+    "detail": "Descanso. Si la fuerza de jueves fue bien: 15-20' de movilidad en casa."
    },
    {
     "d": "SÁB",
-    "title": "Activación suave pre-carrera",
+    "title": "45' Z2 suave",
     "type": "ez",
     "pace": "6:00-6:50",
-    "dist": "4 km",
+    "dist": "7 km",
     "steps": [
      {
       "label": "Inicio",
-      "detail": "1 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
+      "detail": "1.5 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
      },
      {
       "label": "Cuerpo",
-      "detail": "2.5 km a 6:00-6:50/km · FC 124-143"
+      "detail": "4.5 km a 6:00-6:50/km · FC 124-143"
+     },
+     {
+      "label": "Final",
+      "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
      }
     ],
-    "detail": "Solo piernas activas. Cena de carbohidrato y a dormir. Total: ~4 km"
+    "detail": "Aquí estaba la víspera de carrera: hoy sería activación. Nada de carrera — rodaje de reenganche. Total: ~7 km"
    },
    {
     "d": "DOM",
-    "title": "🏁 CARRERA DE LAS EMPRESAS (Madrid)",
-    "type": "race",
-    "pace": "5:30-5:50",
-    "dist": "10 km",
+    "title": "55' Z2 (en lugar de la carrera)",
+    "type": "long",
+    "pace": "6:00-6:50",
+    "dist": "9 km",
     "steps": [
      {
-      "label": "Calentamiento",
-      "detail": "2 km a 6:50-7:45/km + 3-4 strides de 20\" antes de la salida"
+      "label": "Inicio",
+      "detail": "2 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
      },
      {
-      "label": "Km 0-3",
-      "detail": "Controlado: 5:30-5:50 alto o 2-3\"/km más lento. No te lleve la salida."
+      "label": "Cuerpo",
+      "detail": "5.5 km a 6:10-6:50/km · FC 124-143"
      },
      {
-      "label": "Km 3-8",
-      "detail": "Ritmo estable a 5:30-5:50/km · FC 156-166 · aire para hablar frases cortas."
-     },
-     {
-      "label": "Km 8-10",
-      "detail": "Solo si te sientes bien: exprime. Si no, mantén y fin."
-     },
-     {
-      "label": "Logística",
-      "detail": "Salida domingo 13 por la mañana; llega 40' antes."
+      "label": "Final",
+      "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
      }
     ],
-    "detail": "10K a ritmo controlado (Z4). Entrenamiento de calidad, no objetivo: test de forma camino a Getafe. Total: ~12 km"
+    "detail": "Aquí estaba la Empresas. La sustituye un rodaje: la carrera de diciembre real es la San Silvestre el día 31, si el cuerpo lo permite para entonces. Total: ~9 km"
    }
   ],
-  "milestone": "🏁 EMPRESAS · 13 DIC"
+  "milestone": "🤒 RETORNO POST-VÍRICO"
  },
  {
   "num": 27,

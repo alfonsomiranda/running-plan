@@ -902,29 +902,34 @@ def _race_10k(d, title, note, when_note):
             "detail": note + " " + total_line(12)}
 
 for ww in weeks:
-    # ---- Semana 26 (7-13 dic): Carrera de las Empresas el domingo 13 ----
+    # ---- Semana 26 (7-13 dic): RETORNO TRAS VIRUS — sin carrera ----
+    # Fiebre 3-6 dic; el 8 dic quedan dolor muscular y cefalea.
+    # La Carrera de las Empresas (13 dic) se salta: no es objetivo.
     if ww["num"] == 26:
-        ww["milestone"] = "🏁 EMPRESAS · 13 DIC"
-        ww["weekly_km"] = 33
-        ww["long_run"] = 12
-        ww["focus"] = ("Semana con carrera: Carrera de las Empresas el domingo 13 (10K, a ritmo controlado "
-                       "como sesión de calidad). Sin long run esta semana: el volumen del finde lo pone la carrera. "
-                       "Sirve de test de forma camino a Getafe (31 ene).")
+        ww["milestone"] = "🤒 RETORNO POST-VÍRICO"
+        ww["weekly_km"] = 27
+        ww["long_run"] = 9
+        ww["focus"] = ("Semana de regreso tras el proceso vírico (fiebre hasta el ~6 dic). Regla de oro: solo trote "
+                       "Z1/Z2 corto, sin fuerza ni calidad, y se para TODO si reaparecen malestar, tos con esfuerzo o "
+                       "dolor de cabeza al trotar. La Carrera de las Empresas se salta: no es un objetivo y forzarla "
+                       "aquí costaría semanas de base antes de Getafe (31 ene).")
         ww["days"] = [
-            rest_day("LUN"),
-            strength_plus_run("MAR", "A", 3),
-            {"d": "MIÉ", "title": "Z2 + 4 strides", "type": "ez", "pace": Z2, "dist": km(6),
-             "steps": [warm(1.5, Z2, "Inicio"), main_continuous(3.5, Z2, "Cuerpo"),
-                       main_reps(4, "20\"", "<5:15", "40\" trote suave", "Strides finales")],
-             "detail": "Semana de carrera: sin intervalos, solo activación. " + total_line(6)},
-            strength_light_upper("JUE", 3, "Sin tren inferior: carrera el domingo 13."),
-            rest_day("VIE", "Descanso pre-carrera. Prepara dorsal, ropa por capas y cómo llegas."),
-            {"d": "SÁB", "title": "Activación suave pre-carrera", "type": "ez", "pace": Z2, "dist": km(4),
-             "steps": [warm(1, Z1, "Inicio"), main_continuous(2.5, Z2, "Cuerpo")],
-             "detail": "Solo piernas activas. Cena de carbohidrato y a dormir. " + total_line(4)},
-            _race_10k("DOM", "🏁 CARRERA DE LAS EMPRESAS (Madrid)",
-                      "10K a ritmo controlado (Z4). Entrenamiento de calidad, no objetivo: test de forma camino a Getafe.",
-                      "Salida domingo 13 por la mañana; llega 40' antes."),
+            {"d": "LUN", "title": "30' Z1 muy suave (hecho)", "type": "ez", "pace": Z1, "dist": "4,6 km",
+             "steps": [{"label": "Trote", "detail": f"30' a {Z1}/km · FC {FC_Z1} · hecho el 7 dic con el virus recién ido"}],
+             "detail": "Trote de control: el cuerpo responde flojo, normal a los 2 días sin fiebre."},
+            {"d": "MAR", "title": "Descanso · paseo suave (hecho)", "type": "rest", "steps": [], "total": "0 km",
+             "detail": "Madrugón cansado: paseo en vez de trote. El regreso no tiene días fijos, tiene reglas."},
+            {"d": "MIÉ", "title": "30' Z1 suave (pasado de martes)", "type": "ez", "pace": Z1, "dist": km(4),
+             "steps": [{"label": "Trote", "detail": f"30' a {Z1}/km · FC {FC_Z1} · si la cabeza va bien, alarga a 35'"}],
+             "detail": "Solo si despiertas sin dolor de cabeza. Si hay malestar: caminar 30' y mañana otra vez."},
+            strength_light_upper("JUE", 3, "Primera fuerza del regreso, solo si te encuentras bien: tren superior y core, sin cargar piernas."),
+            rest_day("VIE", "Descanso. Si la fuerza de jueves fue bien: 15-20' de movilidad en casa."),
+            {"d": "SÁB", "title": "45' Z2 suave", "type": "ez", "pace": Z2, "dist": km(7),
+             "steps": [warm(1.5, Z1, "Inicio"), main_continuous(4.5, Z2, "Cuerpo"), cool(1, Z1, "Final")],
+             "detail": "Aquí estaba la víspera de carrera: hoy sería activación. Nada de carrera — rodaje de reenganche. " + total_line(7)},
+            {"d": "DOM", "title": "55' Z2 (en lugar de la carrera)", "type": "long", "pace": Z2, "dist": km(9),
+             "steps": [warm(2, Z2_LR, "Inicio"), main_continuous(5.5, Z2_LR, "Cuerpo"), cool(1.5, Z1, "Final")],
+             "detail": "Aquí estaba la Empresas. La sustituye un rodaje: la carrera de diciembre real es la San Silvestre el día 31, si el cuerpo lo permite para entonces. " + total_line(9)},
         ]
 
     # ---- Semana 29 (28 dic-3 ene): San Silvestre el jueves 31 ----
