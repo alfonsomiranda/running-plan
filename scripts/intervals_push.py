@@ -40,8 +40,13 @@ def http(method, url, key, payload=None):
     req = urllib.request.Request(url, data=data, method=method, headers={
         "Authorization": "Basic " + base64.b64encode((key + ":").encode()).decode(),
         "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")[:600]
+        print(f"HTTP {e.code} en {method} {url}\nrespuesta: {body}", file=sys.stderr)
+        raise
 
 
 def parse_pace_band(s):
@@ -137,7 +142,11 @@ def main():
     args = [a for a in args if a.isdigit()]
     if args:
         days_n = int(args[0])
-    key = os.environ.get("INTERVALS_API_KEY", "")
+    key = os.environ.get("INTERVALS_API_KEY", "").strip()
+    athlete = os.environ.get("INTERVALS_ATHLETE_ID", "0").strip() or "0"
+    global API
+    API = f"https://intervals.icu/api/v1/athlete/{athlete}"
+    print(f"auth: key de {len(key)} caracteres · athlete {athlete}")
     zones, fcz = fit()
     weeks = load(os.path.join(HERE, "weeks_full.json"))
     today = datetime.date.today()
