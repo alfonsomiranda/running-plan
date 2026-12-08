@@ -33,6 +33,11 @@ jobs:
       - name: Build site
         run: python3 scripts/build.py
 
+      - name: Push workouts to intervals.icu
+        env:
+          INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
+        run: python3 scripts/intervals_push.py 14
+
       - name: Commit and push
         run: |
           git config user.name 'github-actions'

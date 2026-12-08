@@ -1,0 +1,28 @@
+name: Intervals Push
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Días a subir'
+        default: '14'
+
+permissions:
+  contents: read
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Push plan to intervals.icu
+        env:
+          INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
+        run: python3 scripts/intervals_push.py ${{ github.event.inputs.days || '14' }}
