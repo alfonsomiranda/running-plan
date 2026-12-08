@@ -61,8 +61,10 @@ def parse_pace_band(s):
 
 
 def hr(zone):
-    m = {"Z1": "<124", "Z2": "124-143", "Z3": "143-156", "Z4": "156-166", "Z5": "166-175"}
-    return m.get(zone, "124-143").replace("<", "120-")
+    """Objetivo como % de FC máx (175): sintaxis de intervals.icu"""
+    m = {"Z1": "60-70% HR", "Z2": "70-82% HR", "Z2_LR": "70-80% HR",
+         "Z3": "82-89% HR", "Z4": "89-95% HR", "Z5": "95-100% HR"}
+    return m.get(zone, "70-82% HR")
 
 
 def km_of(dist):
@@ -73,6 +75,11 @@ def km_of(dist):
 def minutes_of(dist):
     m = re.search(r"(\d+)-?(\d+)?\s*min", str(dist))
     return int(m.group(2) or m.group(1)) if m else None
+
+
+def title_minutes(title):
+    m = re.search(r"(\d+)['’]", str(title))
+    return int(m.group(1)) if m else None
 
 
 def reps_of(label):
@@ -112,26 +119,28 @@ def build_workout(day, zones, fcz):
         main = next((s for s in day.get("steps", []) if "Serie" in s.get("label", "")
                      or "Fartlek" in s.get("label", "")), None)
         r = reps_of(main["label"]) if main else None
-        pace = day.get("pace", zones["Z4"])
-        lines.append(f"- 2km {z2}/km {hr('Z2')}hr Calentamiento")
+        zk = zone_of.get(day.get("pace", zones["Z4"]), "Z4")
+        lines.append(f"- 2km {hr('Z2')} Calentamiento {z2}/km")
         if r:
             reps, rep = r
-            lines.append(f"{reps}x\n- {rep} {pace}/km\n- {('400m' if 'm' in rep and len(rep) <= 4 else '400m')} {z1}/km rec")
-        lines.append(f"- 1.5km {z1}/km Enfriamiento")
+            rep = rep.replace("m", "mtr") if rep.endswith("m") and not rep.endswith("km") else rep
+            lines.append(f"{reps}x\n- {rep} {hr(zk)} Serie ({pace}/km)\n- 400mtr {hr('Z1')} rec trote")
+        lines.append(f"- 1.5km {hr('Z1')} Enfriamiento")
         total_min = int(dist_km * 6.2) if dist_km else 50
     elif t == "tempo":
-        pace = day.get("pace", zones["Z3"])
         main = next((s for s in day.get("steps", []) if "Serie" in s.get("label", "")), None)
         r = reps_of(main["label"]) if main else None
-        lines.append(f"- 2km {z2}/km {hr('Z2')}hr Calentamiento")
+        zk = zone_of.get(day.get("pace", zones["Z3"]), "Z3")
+        lines.append(f"- 2km {hr('Z2')} Calentamiento")
         if r:
             reps, rep = r
-            lines.append(f"{reps}x\n- {rep} {pace}/km\n- 3m {z1}/km rec")
-        lines.append(f"- 1.5km {z1}/km Enfriamiento")
+            rep = rep.replace("m", "mtr") if rep.endswith("m") and not rep.endswith("km") else rep
+            lines.append(f"{reps}x\n- {rep} {hr(zk)} Serie ({pace}/km)\n- 3m {hr('Z1')} rec")
+        lines.append(f"- 1.5km {hr('Z1')} Enfriamiento")
         total_min = int(dist_km * 6.2) if dist_km else 45
     else:  # ez / long
-        mins = minutes_of(day.get("dist", "")) or int((dist_km or 6) * 6.2)
-        lines.append(f"- {mins}m {pace}/km {hr(zkey)}hr {day['title']}")
+        mins = title_minutes(day["title"]) or minutes_of(day.get("dist", "")) or int((dist_km or 6) * 6.2)
+        lines.append(f"- {mins}m {hr(zkey)} {day['title']} (orientativo {pace}/km)")
         total_min = mins
     return {"category": "WORKOUT", "type": "Run", "name": day["title"],
             "description": "\n".join(lines), "moving_time": total_min * 60}, False
