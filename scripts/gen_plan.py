@@ -907,7 +907,7 @@ for ww in weeks:
     # La Carrera de las Empresas (13 dic) se salta: no es objetivo.
     if ww["num"] == 26:
         ww["milestone"] = "🤒 RETORNO POST-VÍRICO"
-        ww["weekly_km"] = 22
+        ww["weekly_km"] = 27
         ww["long_run"] = 9
         ww["focus"] = ("Semana de regreso tras el proceso vírico (fiebre hasta el ~6 dic). Regla de oro: solo trote "
                        "Z1/Z2 corto, sin fuerza ni calidad, y se para TODO si reaparecen malestar, tos con esfuerzo o "
@@ -917,14 +917,13 @@ for ww in weeks:
             {"d": "LUN", "title": "30' Z1 muy suave (hecho)", "type": "ez", "pace": Z1, "dist": "4,6 km",
              "steps": [{"label": "Trote", "detail": f"30' a {Z1}/km · FC {FC_Z1} · hecho el 7 dic con el virus recién ido"}],
              "detail": "Trote de control: el cuerpo responde flojo, normal a los 2 días sin fiebre."},
-            {"d": "MAR", "title": "30' Z1 suave", "type": "ez", "pace": Z1, "dist": km(4),
+            {"d": "MAR", "title": "Descanso · paseo suave (hecho)", "type": "rest", "steps": [], "total": "0 km",
+             "detail": "Madrugón cansado: paseo en vez de trote. El regreso no tiene días fijos, tiene reglas."},
+            {"d": "MIÉ", "title": "30' Z1 suave (pasado de martes)", "type": "ez", "pace": Z1, "dist": km(4),
              "steps": [{"label": "Trote", "detail": f"30' a {Z1}/km · FC {FC_Z1} · si la cabeza va bien, alarga a 35'"}],
-             "detail": "Solo si despiertas sin dolor de cabeza. Si hay malestar: cambia por caminar 30'."},
-            rest_day("MIÉ", "Descanso o caminar 30'. El cuerpo asimila; no hay prisa."),
-            {"d": "JUE", "title": "35' Z1-Z2", "type": "ez", "pace": Z1, "dist": km(5),
-             "steps": [warm(1, Z1, "Inicio"), main_continuous(3, Z1, "Cuerpo"), cool(1, Z1, "Final")],
-             "detail": "Primera toma de contacto algo más larga. FC manda: si a 6:30 vas a FC 140, perfecto."},
-            rest_day("VIE", "Descanso. Si cero síntomas desde el jueves: 15-20' de core/movilidad en casa."),
+             "detail": "Solo si despiertas sin dolor de cabeza. Si hay malestar: caminar 30' y mañana otra vez."},
+            strength_light_upper("JUE", 3, "Primera fuerza del regreso, solo si te encuentras bien: tren superior y core, sin cargar piernas."),
+            rest_day("VIE", "Descanso. Si la fuerza de jueves fue bien: 15-20' de movilidad en casa."),
             {"d": "SÁB", "title": "45' Z2 suave", "type": "ez", "pace": Z2, "dist": km(7),
              "steps": [warm(1.5, Z1, "Inicio"), main_continuous(4.5, Z2, "Cuerpo"), cool(1, Z1, "Final")],
              "detail": "Aquí estaba la víspera de carrera: hoy sería activación. Nada de carrera — rodaje de reenganche. " + total_line(7)},

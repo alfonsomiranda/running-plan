@@ -4013,7 +4013,7 @@
   "block": 2,
   "phase": 1,
   "phase_name": "Transición · Reconstrucción base",
-  "weekly_km": 22,
+  "weekly_km": 27,
   "long_run": 9,
   "focus": "Semana de regreso tras el proceso vírico (fiebre hasta el ~6 dic). Regla de oro: solo trote Z1/Z2 corto, sin fuerza ni calidad, y se para TODO si reaparecen malestar, tos con esfuerzo o dolor de cabeza al trotar. La Carrera de las Empresas se salta: no es un objetivo y forzarla aquí costaría semanas de base antes de Getafe (31 ene).",
   "deload": false,
@@ -4034,7 +4034,15 @@
    },
    {
     "d": "MAR",
-    "title": "30' Z1 suave",
+    "title": "Descanso · paseo suave (hecho)",
+    "type": "rest",
+    "steps": [],
+    "total": "0 km",
+    "detail": "Madrugón cansado: paseo en vez de trote. El regreso no tiene días fijos, tiene reglas."
+   },
+   {
+    "d": "MIÉ",
+    "title": "30' Z1 suave (pasado de martes)",
     "type": "ez",
     "pace": "6:50-7:45",
     "dist": "4 km",
@@ -4044,37 +4052,33 @@
       "detail": "30' a 6:50-7:45/km · FC <124 · si la cabeza va bien, alarga a 35'"
      }
     ],
-    "detail": "Solo si despiertas sin dolor de cabeza. Si hay malestar: cambia por caminar 30'."
-   },
-   {
-    "d": "MIÉ",
-    "title": "Descanso total",
-    "type": "rest",
-    "steps": [],
-    "total": "0 km",
-    "detail": "Descanso o caminar 30'. El cuerpo asimila; no hay prisa."
+    "detail": "Solo si despiertas sin dolor de cabeza. Si hay malestar: caminar 30' y mañana otra vez."
    },
    {
     "d": "JUE",
-    "title": "35' Z1-Z2",
-    "type": "ez",
-    "pace": "6:50-7:45",
-    "dist": "5 km",
+    "title": "3km activación + Fuerza ligera (sin piernas)",
+    "type": "strength",
+    "pace": "Fuerza ligera",
+    "dist": "3km + 20min",
     "steps": [
      {
-      "label": "Inicio",
-      "detail": "1 km a 6:50-7:45/km · FC <124 · trote muy suave para activar"
+      "label": "1. Trote de activación",
+      "detail": "3km a 6:00-6:50/km · FC<140 · solo activar"
      },
      {
-      "label": "Cuerpo",
-      "detail": "3 km a 6:50-7:45/km · FC <124"
+      "label": "2. Press banca/flexiones",
+      "detail": "3×12 · 50% RM · descanso 75\""
      },
      {
-      "label": "Final",
-      "detail": "5-8 min caminando o trote muy suave a 6:50-7:45/km · deja que la FC baje por debajo de 120"
+      "label": "3. Remo mancuerna",
+      "detail": "3×12 c/lado · 20-22kg · descanso 60\""
+     },
+     {
+      "label": "4. Plancha + Pallof",
+      "detail": "3×40\" plancha + 3×10 Pallof c/lado"
      }
     ],
-    "detail": "Primera toma de contacto algo más larga. FC manda: si a 6:30 vas a FC 140, perfecto."
+    "detail": "Primera fuerza del regreso, solo si te encuentras bien: tren superior y core, sin cargar piernas. Total: ~3 km"
    },
    {
     "d": "VIE",
@@ -4082,7 +4086,7 @@
     "type": "rest",
     "steps": [],
     "total": "0 km",
-    "detail": "Descanso. Si cero síntomas desde el jueves: 15-20' de core/movilidad en casa."
+    "detail": "Descanso. Si la fuerza de jueves fue bien: 15-20' de movilidad en casa."
    },
    {
     "d": "SÁB",
