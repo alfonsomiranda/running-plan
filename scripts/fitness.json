@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07",
-  "source": "Recalibración determinista desde Strava (sem 26, 3 runs, 19 km). sin cambios de banda",
-  "notes": "Semana 26: 19.4 km reales de 33 previstos (59%), 3 de 5 sesiones con carrera. Sin cambios de ritmo: datos estables.",
+  "updated": "2026-12-14",
+  "source": "Recalibración determinista desde Strava (sem 27, 4 runs, 31 km). sin cambios de banda",
+  "notes": "Semana 27: 30.9 km reales de 34 previstos (91%), 4 de 5 sesiones con carrera, mediana Z2 6:04/km. Sin cambios de ritmo: datos estables.",
   "zones": {
     "Z1": "6:50-7:45",
     "Z2": "6:00-6:50",
